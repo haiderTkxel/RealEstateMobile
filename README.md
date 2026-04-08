@@ -2,6 +2,22 @@ This is a new [**React Native**](https://reactnative.dev) project, bootstrapped 
 
 # Getting Started
 
+## Environment Setup
+
+Create a local env file before running the app:
+
+```sh
+cp .env.example .env
+```
+
+Narrative generator configuration is loaded from `.env`:
+
+- `NARRATIVE_ENV` (`development` | `staging` | `production`)
+- `OPENAI_API_KEY`
+- `OPENAI_MODEL`
+- `NARRATIVE_HTTP_ENDPOINT`
+- `NARRATIVE_HTTP_API_KEY`
+
 > **Note**: Make sure you have completed the [Set Up Your Environment](https://reactnative.dev/docs/set-up-your-environment) guide before proceeding.
 
 ## Step 1: Start Metro
